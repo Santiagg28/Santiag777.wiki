@@ -10,10 +10,10 @@ Solución de software para la gestión automatizada y segura de accesos en edifi
 - Establecer criterios de cumplimiento normativo
 
 ### Alcance
-**Incluye**:  
-Componentes de software principales  
-**Excluye**:  
-Adquisición de hardware físico
+ **Incluye**:  
+  - Componentes de software principales  
+ **Excluye**:  
+  - Adquisición de hardware físico
 
 ---
 
@@ -27,13 +27,13 @@ Adquisición de hardware físico
 | Baja   | Funcionalidades deseables     | Análisis avanzados |
 
 ### Formatos de texto
-- **Negrita**: Términos clave (ej. cumplimiento GDPR)
-- `Código`: Identificadores de requisitos (REQ-<número>)
-- _Cursiva_: Marcadores de posición (_<organización>_)
-
+ - **Negrita**: Términos clave (ej. cumplimiento GDPR)
+ - `Código`: Identificadores de requisitos (REQ-<número>)
+ - _Cursiva_: Marcadores de posición (_<organización>_)
+ 
 ---
 
-## 1.3 Audiencia Objetivo
+### 1.3 Audiencia Objetivo
 
 | Rol                  | Secciones relevantes         | Responsabilidades clave         |
 |----------------------|-----------------------------|----------------------------------|
@@ -44,39 +44,39 @@ Adquisición de hardware físico
 
 ---
 
-## 1.4 Alcance del Producto
+### 1.4 Alcance del Producto
 
-### Situación actual
-- Procesos manuales de registro
-- Vulnerabilidades de seguridad
-- Ineficiencias operativas
+ ### Situación actual
+  - Procesos manuales de registro
+  - Vulnerabilidades de seguridad
+  - Ineficiencias operativas
 
 ### Solución propuesta
-**Funcionalidades principales**:
-1. Registro de visitantes con validación de identidad
-2. Generación de credenciales digitales QR
-3. Gestión de permisos basada en roles
+ **Funcionalidades principales**:
+ 1. Registro de visitantes con validación de identidad
+ 2. Generación de credenciales digitales QR
+ 3. Gestión de permisos basada en roles
 
-**Limitaciones**:
-- No incluye tecnología de reconocimiento facial
-- No soporta integración con sistemas de RRHH personalizados
+ **Limitaciones**:
+ - No incluye tecnología de reconocimiento facial
+ - No soporta integración con sistemas de RRHH personalizados
 
-**Objetivos de rendimiento**:
-- Reducir accesos no autorizados en un 90%
-- Tiempo máximo de registro: 2 minutos por visitante
+ **Objetivos de rendimiento**:
+ - Reducir accesos no autorizados en un 90%
+ - Tiempo máximo de registro: 2 minutos por visitante
 
 ---
 
 ## 1.5 Referencias
 
-### Marco normativo
-- Reglamento GDPR, Artículo 17 (protección de datos)
-- Ley Local 123/2020 sobre control de accesos (España)
+ ### Marco normativo
+  - Reglamento GDPR, Artículo 17 (protección de datos)
+  - Ley Local 123/2020 sobre control de accesos (España)
 
 ### Estándares técnicos
-- Norma IEEE 830-1998 para documentación SRS
-- Especificación RFC 7519 para tokens JWT
+  - Norma IEEE 830-1998 para documentación SRS
+  - Especificación RFC 7519 para tokens JWT
 
 ### Documentación del proyecto
-- Acta de constitución del proyecto (v2.1)
-- Prototipos de interfaz de usuario (repositorio Figma)
+  - Acta de constitución del proyecto (v2.1)
+  - Prototipos de interfaz de usuario (repositorio Figma)
